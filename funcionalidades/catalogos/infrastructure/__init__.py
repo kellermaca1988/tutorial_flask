@@ -1,0 +1,4 @@
+"""
+Infraestructura para catálogos.
+"""
+
